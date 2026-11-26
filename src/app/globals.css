@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), "Inter", system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --color-paper: #fcfcfc;
+  --color-rail: #f7f7f7;
+  --color-ink: #1f1f1f;
+  --color-hair: #ebebeb;
+  --color-mute: #737373;
+  --color-faint: #a3a3a3;
+  --color-ok: #16a34a;
+  --color-bad: #dc2626;
+  --color-warn: #d97706;
+  --color-link: #2563eb;
+}
+
+:root {
+  --hg-font-family-sans: var(--font-inter), "Inter", system-ui, sans-serif;
+  color-scheme: light;
+}
+
+html,
+body {
+  background: var(--color-paper);
+  letter-spacing: -0.006em;
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+.box {
+  background: #fff;
+  border: 1px solid var(--color-hair);
+  border-radius: 8px;
+}
+
+.page-title {
+  font-size: 24px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.section-title {
+  font-size: 13px;
+  color: var(--color-mute);
+}
+
+.data-table {
+  width: 100%;
+  font-size: 13px;
+  border-collapse: collapse;
+}
+
+.data-table th {
+  text-align: left;
+  font-weight: 400;
+  font-size: 12.5px;
+  color: var(--color-mute);
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--color-hair);
+}
+
+.data-table td {
+  padding: 11px 14px;
+  border-bottom: 1px solid var(--color-hair);
+  vertical-align: top;
+}
+
+.data-table tr:last-child td {
+  border-bottom: 0;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.rise {
+  animation: rise 0.3s ease-out both;
+}
